@@ -1,6 +1,6 @@
 // Caches the app shell so the app opens instantly and works offline.
 // Live data is handled by Firestore's own offline cache, not by this file.
-const CACHE = "groceries-v1";
+const CACHE = "groceries-v3";
 const SHELL = ["./", "index.html", "style.css", "app.js", "config.js", "seed.js", "manifest.json",
   "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
