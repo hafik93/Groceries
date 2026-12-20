@@ -1,0 +1,17 @@
+rules_version = '2';
+
+// Only the one family login may read or write anything.
+// Even though the Firebase API key is public (that is normal for web apps),
+// nobody else can read your data, because their email will not match.
+//
+// If you changed EMAIL_DOMAIN in public/config.js, or want a different login
+// username than "family", change the email below to match.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /families/{familyId}/{document=**} {
+      allow read, write: if request.auth != null
+                         && request.auth.token.email == "family@family-grocery.app";
+    }
+  }
+}
