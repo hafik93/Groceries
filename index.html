@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#16a34a">
+<meta name="theme-color" content="#f2f5ef">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -16,12 +16,11 @@
 </head>
 <body>
 
-<!-- LOGIN -->
 <section id="login" class="login hidden">
   <form id="loginForm" class="login-card" autocomplete="on">
     <div class="logo">🛒</div>
     <h1>Family Groceries</h1>
-    <p class="muted">Sign in with your family login</p>
+    <p class="muted">Sign in with your family login.</p>
     <label>Username
       <input id="lu" type="text" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required>
     </label>
@@ -33,20 +32,19 @@
   </form>
 </section>
 
-<!-- APP -->
 <div id="app" class="hidden">
   <header class="top">
-    <h1>🛒 Family Groceries</h1>
+    <div class="ttl"><h1 id="title">Add to list</h1><p id="hdate"></p></div>
     <span id="offline" class="pill hidden">Offline</span>
-    <button id="logout" class="icon-btn" aria-label="Sign out" title="Sign out">⎋</button>
+    <button id="logout" class="icon-btn" aria-label="Sign out" title="Sign out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H5v16h5M15 8l4 4-4 4M19 12H9"/></svg></button>
   </header>
   <main id="view"></main>
   <nav class="tabs" id="nav">
-    <button data-tab="add"><span class="ti">➕</span><span>Add</span></button>
-    <button data-tab="list"><span class="ti">📝</span><span>List</span><b class="badge" id="b-list"></b></button>
-    <button data-tab="shop"><span class="ti">🛍️</span><span>Shop</span><b class="badge" id="b-shop"></b></button>
-    <button data-tab="products"><span class="ti">📦</span><span>Products</span></button>
-    <button data-tab="history"><span class="ti">🕘</span><span>History</span></button>
+    <button data-tab="add"><span class="ti"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span><span>Add</span></button>
+    <button data-tab="list"><span class="ti"><svg viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10"/><path d="M3.5 6l1.2 1.2L7 4.8M3.5 12l1.2 1.2L7 10.8M3.5 18l1.2 1.2L7 16.8"/></svg></span><span>List</span><b class="badge" id="b-list"></b></button>
+    <button data-tab="shop"><span class="ti"><svg viewBox="0 0 24 24"><path d="M3 10h18l-2 9a2 2 0 0 1-2 1.5H7A2 2 0 0 1 5 19z"/><path d="M8 10l3-6M16 10l-3-6"/></svg></span><span>Shop</span><b class="badge" id="b-shop"></b></button>
+    <button data-tab="products"><span class="ti"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg></span><span>Products</span></button>
+    <button data-tab="history"><span class="ti"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span>History</span></button>
   </nav>
 </div>
 
